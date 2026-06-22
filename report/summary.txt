@@ -1,0 +1,28 @@
+Week 7 - Delta Lake MERGE Assignment Summary
+
+Objective:
+The objective of this assignment was to perform incremental data processing using Delta Lake and understand the MERGE operation for updating and inserting records efficiently.
+
+Work Performed:
+1. Loaded the customer master dataset into a Spark DataFrame.
+2. Performed data cleaning by removing duplicate records and handling null values.
+3. Created a Delta table from the cleaned master dataset.
+4. Loaded an incremental dataset containing new and updated customer records.
+5. Applied the Delta Lake MERGE operation to update existing records and insert new records.
+6. Validated the final dataset using row count and duplicate checks.
+7. Displayed the final merged dataset and analyzed the results.
+
+Results:
+- Existing customer records were updated successfully.
+- New customer records were inserted successfully.
+- No duplicate customer IDs were found after the MERGE operation.
+- Data consistency was maintained throughout the process.
+
+Key Learnings:
+- Delta Lake supports ACID transactions.
+- MERGE enables UPSERT operations (Update + Insert).
+- Incremental processing improves efficiency by processing only new or changed data.
+- Delta Lake helps maintain reliable and consistent data pipelines.
+
+Conclusion:
+The assignment successfully demonstrated incremental data processing using Delta Lake MERGE operations. The final dataset was validated and confirmed to be accurate without duplicate records.
